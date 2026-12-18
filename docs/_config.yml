@@ -6,3 +6,4 @@ baseurl: /apify-examples
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+header_pages: []  # no long article titles in the top menu; the home page lists them
