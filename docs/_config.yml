@@ -1,0 +1,8 @@
+title: hyraxdata tutorials
+description: Practical guides for app reviews, AI search visibility, keyword research and hiring data with Apify Actors.
+theme: minima
+url: https://hyraxdata.github.io
+baseurl: /apify-examples
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
